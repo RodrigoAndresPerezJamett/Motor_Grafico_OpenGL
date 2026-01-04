@@ -1,0 +1,57 @@
+﻿  Application.cpp
+c:\dev\opengl\opengl\src\hdr\camera.h(27): warning C4091: 'static ': ignored on left of 'Camera::Camera_Movement' when no variable is declared
+c:\dev\opengl\opengl\src\application.cpp(121): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+c:\dev\opengl\opengl\src\application.cpp(122): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  ShaderProgram.cpp
+c:\dev\opengl\opengl\src\shaderprogram.cpp(111): warning C4244: 'argument': conversion from 'T' to 'GLfloat', possible loss of data
+          with
+          [
+              T=int
+          ]
+  c:\dev\opengl\opengl\src\hdr\shaderprogram.h(33): note: see reference to function template instantiation 'void ShaderProgram::SetUniform<int>(const std::string &,int *,unsigned int)' being compiled
+c:\dev\opengl\opengl\src\shaderprogram.cpp(113): warning C4244: 'argument': conversion from 'T' to 'GLfloat', possible loss of data
+          with
+          [
+              T=int
+          ]
+c:\dev\opengl\opengl\src\shaderprogram.cpp(125): warning C4244: 'argument': conversion from 'T' to 'GLfloat', possible loss of data
+          with
+          [
+              T=int
+          ]
+  c:\dev\opengl\opengl\src\hdr\shaderprogram.h(36): note: see reference to function template instantiation 'void ShaderProgram::SetUniform<int>(const std::string &,int,int,int)' being compiled
+c:\dev\opengl\opengl\src\shaderprogram.cpp(88): warning C4244: 'argument': conversion from 'T' to 'GLfloat', possible loss of data
+          with
+          [
+              T=int
+          ]
+  c:\dev\opengl\opengl\src\hdr\shaderprogram.h(39): note: see reference to function template instantiation 'void ShaderProgram::SetUniform<int>(const std::string &,int)' being compiled
+c:\dev\opengl\opengl\src\shaderprogram.cpp(88): warning C4244: 'argument': conversion from 'T' to 'GLfloat', possible loss of data
+          with
+          [
+              T=unsigned int
+          ]
+  c:\dev\opengl\opengl\src\hdr\shaderprogram.h(40): note: see reference to function template instantiation 'void ShaderProgram::SetUniform<unsigned int>(const std::string &,unsigned int)' being compiled
+c:\dev\opengl\opengl\src\shaderprogram.cpp(90): warning C4244: 'argument': conversion from 'T' to 'GLint', possible loss of data
+          with
+          [
+              T=float
+          ]
+  c:\dev\opengl\opengl\src\hdr\shaderprogram.h(41): note: see reference to function template instantiation 'void ShaderProgram::SetUniform<float>(const std::string &,float)' being compiled
+  Generating Code...
+glfw3.lib(context.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(context.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(init.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(init.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(input.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(input.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(monitor.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(monitor.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(vulkan.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(vulkan.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(window.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(window.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(win32_init.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(win32_init.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(win32_joystick.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(win32_joystick.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(win32_monitor.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(win32_monitor.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(win32_time.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(win32_time.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(win32_thread.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(win32_thread.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(win32_window.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(win32_window.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(wgl_context.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(wgl_context.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(egl_context.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(egl_context.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+glfw3.lib(osmesa_context.obj) : warning LNK4099: PDB 'glfw.pdb' was not found with 'glfw3.lib(osmesa_context.obj)' or at 'C:\dev\OpenGL\bin\Debug\x64\glfw.pdb'; linking object as if no debug info
+  OpenGL.vcxproj -> C:\dev\OpenGL\bin\Debug\x64\OpenGL.exe
